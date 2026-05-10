@@ -1,0 +1,9 @@
+google-genai
+sentence-transformers
+faiss-cpu
+rank-bm25
+pymupdf
+redis
+python-dotenv
+gradio>=5.33.0
+# v2 — CoT thinking accordion
